@@ -25,9 +25,8 @@ Je conçois des outils open-source, des stores décentralisés, des portails Web
 
 ---
 
-### 🚀 Projets Phares
+### 🚀 Projets PS5 & Écosystème `evoX-CoreOS`
 
-#### 🌌 Écosystème `evoX-CoreOS`
 | Dépôt | Description | Liens |
 | :--- | :--- | :---: |
 | **evoX-CoreOS** | Agrégation automatisée de payloads PS5, PKG, FFPFSC, flux OPML et packs AIO | [Voir](https://github.com/nexgen999/evoX-CoreOS) |
@@ -36,13 +35,22 @@ Je conçois des outils open-source, des stores décentralisés, des portails Web
 | **evoX-CoreOS_Pegasus-Store** | Storefront web décentralisé et forkable pour la communauté | [Voir](https://github.com/nexgen999/evoX-CoreOS_Pegasus-Store) |
 | **EvoX-Universal.Store** | Store universel avec outils GUI Python (`rules_builder.py`, `opml_build.py`) | [Voir](https://github.com/nexgen999/EvoX-Universal.Store) |
 | **Evox-sender** | Envoi de payloads ELF vers la PS5 en réseau local (`index.html` / `server.js`) | [Voir](https://github.com/nexgen999/Evox-sender) |
+| **PS5-Repository-List** | Annuaire automatisé par GitHub Actions, dashboard web et GUI Python des dépôts PS5 | [Voir](https://github.com/nexgen999/PS5-Repository-List) |
 
-#### 🐧 PlayStation 5 sous Linux (Fedora / `kexec`)
+---
+
+### 🐧 PlayStation 5 sous Linux (Fedora / `kexec`)
+
 | Dépôt | Description | Liens |
 | :--- | :--- | :---: |
+| **PS5-Fedora** | Dépôt principal et base du projet Fedora pour PlayStation 5 | [Voir](https://github.com/nexgen999/PS5-Fedora) |
+| **PS5-Fedora-Wiki** | Documentation et wiki complet du projet PS5-Fedora | [Voir](https://github.com/nexgen999/PS5-Fedora-Wiki) |
 | **PS5-Fedora_Desktop-Edition** | Images Fedora Desktop personnalisées pour PS5 (recettes `distrobuilder`, codecs RPM Fusion) | [Voir](https://github.com/nexgen999/PS5-Fedora_Desktop-Edition) |
+| **PS5-Fedora_Test_Build** | Builds de test et images expérimentales Fedora pour PS5 | [Voir](https://github.com/nexgen999/PS5-Fedora_Test_Build) |
+| **ps5-fedora-manager** | Application de gestion système et configuration pour Fedora sur PS5 | [Voir](https://github.com/nexgen999/ps5-fedora-manager) |
+| **PS5-Fedora_Gaming-Center** | Centre de jeu et lanceur dédié pour PS5 sous Fedora | [Voir](https://github.com/nexgen999/PS5-Fedora_Gaming-Center) |
+| **PS5-Fedora_Addons-Scripts** | Addons et scripts d'automatisation et de personnalisation pour PS5-Fedora | [Voir](https://github.com/nexgen999/PS5-Fedora_Addons-Scripts) |
 | **PS5-Fedora-Guides** | Série de 13 guides vidéo post-installation (`.webm`) pour configurer Fedora sur PS5 | [Voir](https://github.com/nexgen999/PS5-Fedora-Guides) |
-| **PS5-Repository-List** | Annuaire automatisé par GitHub Actions, dashboard web et GUI Python des dépôts PS5 | [Voir](https://github.com/nexgen999/PS5-Repository-List) |
 
 > *Autres outils locaux :* `ps5_manager.py` (Python/GTK), `dualboot.py` (gestionnaire de profils `kexec` `/boot/efi` en Tkinter), `scraper.py` (catalogues JSON Archive.org).
 
@@ -83,7 +91,7 @@ Je conçois des outils open-source, des stores décentralisés, des portails Web
 ### 🤝 Crédits & Communauté
 
 Un grand merci à tous les développeurs et équipes de la scène PS5 homebrew pour l'inspiration, l'entraide et le partage :
-`itsPLK` • `MasterPS0` • `mustafa` • `nazky` • `seregonwar` • `stonemodder` • `pippo` • `DLPS Team` • `phoenixx` • `VoX DoN` • `maj0r` • `ArkSama` • `aldostools` • `BX-AM` • `Pegasus Team`
+`itsPLK` • `MasterPS0` • `mustafa` • `nazky` • `seregonwar` • `stonemodder` • `pippo` • `phoenixx` • `VoX DoN` • `maj0r` • `ArkSama` • `aldostools` • `BX-AM` • `Pegasus Team`
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0070d1,50:003087,100:0d1117&height=100&section=footer" width="100%" />
