@@ -19,7 +19,7 @@ Bienvenue sur mon profil ! Je suis **nexgen999**, développeur autodidacte et pa
 
 Je conçois des outils open-source, des stores décentralisés, des portails WebKit et des utilitaires graphiques (GUI) pensés pour être simples, visuels et résilients. Tous mes projets sont **gratuits, open-source et forkables** — *sharing is free*, pas de dons demandés !
 
-- 🎮 **Focus principal :** Homebrew PS5, WebKit Exploits, Linux on PS5 (Fedora / Bazzite / SteamOS)
+- 🎮 **Focus principal :** Homebrew PS5, WebKit Exploits, Linux on PS5 (Fedora / Proxmox / Ubuntu)
 - 🧰 **Philosophie :** Décentralisation, redondance et outils clés en main avec interfaces graphiques
 - 💬 **Me contacter / Discuter :** Retrouvez-moi sur IRC **EFnet** — canal `#evoX-CoreOS` (recommandé avec [Halloy](https://halloy.chat))
 
