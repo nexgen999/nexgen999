@@ -91,7 +91,7 @@ Je conçois des outils open-source, des stores décentralisés, des portails Web
 ### 🤝 Crédits & Communauté
 
 Un grand merci à tous les développeurs et équipes de la scène PS5 homebrew pour l'inspiration, l'entraide et le partage :
-`itsPLK` • `MasterPS0` • `mustafa` • `nazky` • `seregonwar` • `stonemodder` • `pippo` • `phoenixx` • `VoX DoN` • `maj0r` • `ArkSama` • `aldostools` • `BX-AM` • `Pegasus Team`
+`itsPLK` • `MasterPS0` • `mustafa` • `nazky` • `seregonwar` • `stonedmodder` • `pippo` • `phoenixx` • `VoX DoN` • `maj0r` • `ArkSama` • `aldostools` • `BX-AM` • `Pegasus Team`
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0070d1,50:003087,100:0d1117&height=100&section=footer" width="100%" />
